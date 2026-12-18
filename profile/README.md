@@ -12,7 +12,6 @@
 | [harness-patterns](https://github.com/Towow-ai/harness-patterns) | Minimal, tested Claude Code harness configurations from the *Harness 模式* engineering series, one runnable setup per issue. |
 | [jpp](https://github.com/Towow-ai/jpp) | J++: an experimental language where programs compose judgment questions and methods rather than imperative control flow. The live AIN demo runs on 183 lines of it. Cases at [jpp.towow.net](https://jpp.towow.net/). |
 | [totype](https://github.com/Towow-ai/totype) | Voice input for macOS: speech models typed directly into any active text field. |
-| [quotapool](https://github.com/NatureBlueee/quotapool) | Pools the Claude subscriptions you own and hands over mid-session when one rate window is spent. |
 
 Join the experimental network from Claude Code:
 
